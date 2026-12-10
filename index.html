@@ -1,0 +1,46 @@
+<!-- Built by @frenkiofficial — https://github.com/frenkiofficial -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Content Repurposer</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>AI Content Repurposer</h1>
+  <p>One good post becomes a week of content: an X thread, a LinkedIn post, an Instagram caption and a newsletter snippet.</p>
+  <div class="presets" id="samples"></div>
+</header>
+<main>
+  <section class="card">
+    <h2>Source content</h2>
+    <label>Title <input id="title" type="text"></label>
+    <label>Text <textarea id="source" rows="9"></textarea></label>
+    <div class="row">
+      <label>Tone
+        <select id="tone"></select>
+      </label>
+      <label>Call to action <input id="cta" type="text" value="Follow for more practical tips."></label>
+    </div>
+    <div class="stats">
+      <div><strong id="srcWords">–</strong><span>Source words</span></div>
+      <div><strong id="srcSentences">–</strong><span>Sentences</span></div>
+      <div><strong id="outputs">4</strong><span>Outputs</span></div>
+      <div><strong id="saved">–</strong><span>Words generated</span></div>
+    </div>
+  </section>
+  <section class="card">
+    <h2>Repurposed outputs</h2>
+    <div class="tabs" id="tabs"></div>
+    <article id="preview" class="preview"></article>
+    <button id="copyBtn" type="button">Copy this output</button>
+    <p id="copyNote" class="note"></p>
+  </section>
+</main>
+<footer>Built by <a href="https://github.com/frenkiofficial">@frenkiofficial</a></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
